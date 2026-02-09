@@ -2,15 +2,93 @@
 <html lang="sk">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kontakt – SOŠ technická Michalovce</title>
 <link rel="stylesheet" href="style.css">
+<style>
+.contact-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 40px auto 0 auto;
+    align-items: center;
+}
+.contact-info {
+    background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(30, 58, 95, 0.12);
+    border: 1px solid rgba(62, 122, 176, 0.1);
+}
+.contact-info h3 {
+    color: #2e5c8a;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+.contact-info p {
+    color: #556;
+    margin-bottom: 15px;
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+.contact-info strong {
+    color: #2e5c8a;
+    font-weight: 600;
+    display: block;
+    margin-top: 20px;
+    margin-bottom: 5px;
+}
+.contact-info a {
+    color: #3b7ab0;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+.contact-info a:hover {
+    color: #2e5c8a;
+    text-decoration: underline;
+}
+.map-container {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(30, 58, 95, 0.12);
+    height: 100%;
+    min-height: 400px;
+}
+@media(max-width: 768px) {
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .map-container {
+        min-height: 300px;
+    }
+}
+</style>
 </head>
 
 <body>
+<div class="scroll-progress"></div>
 
-<header>
-<h1>Kontakt</h1>
 </header>
+
+<button class="mobile-menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<nav>
+</header>
+</header>
+
+<button class="mobile-menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
 
 <nav>
 <a href="index.html">O škole</a>
@@ -21,28 +99,74 @@
 </nav>
 
 <section>
-<h2>Kontaktujte nás</h2>
+<h2>Informácie a poloha</h2>
 
-<p><strong>Stredná odborná škola technická</strong></p>
-<p>Partizánska 1, 071 92 Michalovce</p>
-<p>📞 +421 56 644 1459</p>
-<p>📧 sostmi@sostmi.sk</p>
-
-<h2>Kde nás nájdete</h2>
-
-<iframe
-    src="https://www.google.com/maps?q=Partizánska%201%20Michalovce&output=embed"
-    width="100%"
-    height="350"
-    style="border:0; border-radius:12px;"
-    allowfullscreen=""
-    loading="lazy">
-</iframe>
+<div class="contact-wrapper">
+    <div class="contact-info">
+        <h3>Stredná odborná škola technická</h3>
+        <p>Naša škola sa nachádza v centre Michaloviec na mieste s dobrou dostupnosťou a dostatočným parkovaním.</p>
+        
+        <strong>Poštová adresa:</strong>
+        <p>Partizánska 1<br>071 92 Michalovce<br>Slovenská republika</p>
+        
+        <strong>Telefónny kontakt:</strong>
+        <p><a href="tel:+42156644145">+421 56 644 1459</a><br>
+        Pracovná doba: Pondelok – Piatok, 7:00 – 16:00</p>
+        
+        <strong>Emailový kontakt:</strong>
+        <p><a href="mailto:sostmi@sostmi.sk">sostmi@sostmi.sk</a><br>
+        Odpovedáme do 24 hodín</p>
+        
+        <strong>Návšteva školy:</strong>
+        <p>Deň otvorených dverí sa koná v máji. Individuálne prehliadky po dohode telefonicky alebo emailom.</p>
+    </div>
+    
+    <div class="map-container">
+        <iframe
+            src="https://www.google.com/maps?q=Partizánska%201%20Michalovce&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy">
+        </iframe>
+    </div>
+</div>
 </section>
 
 <footer>
-© 2026 SOŠ technická Michalovce
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>O škole</h3>
+            <p>Poskytujeme moderné technické vzdelávanie s dôrazom na praktické zručnosti a prípravu na pracovný trh.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Rýchle odkazy</h3>
+            <ul>
+                <li><a href="index.html">O škole</a></li>
+                <li><a href="odbory.html">Odbory</a></li>
+                <li><a href="prijimanie.html">Prijímacie konanie</a></li>
+                <li><a href="galeria.html">Galéria</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Kontakt</h3>
+            <p><strong>Adresa:</strong><br>Partizánska 1<br>071 92 Michalovce</p>
+            <p><strong>Telefón:</strong><br><a href="tel:+42156644145">+421 56 644 1459</a></p>
+            <p><strong>Email:</strong><br><a href="mailto:sostmi@sostmi.sk">sostmi@sostmi.sk</a></p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 SOŠ technická Michalovce. Všetky práva vyhradené.</p>
+    </div>
 </footer>
 
+<button class="back-to-top">↑</button>
+
 </body>
+<script src="script.js"></script>
 </html>

@@ -2,16 +2,69 @@
 <html lang="sk">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SOŠ technická Michalovce</title>
 <link rel="stylesheet" href="style.css">
+<style>
+/* Rozšírené štýly pre sekciu "O škole" */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto 0 auto;
+}
+.about-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(30, 58, 95, 0.12), 0 1px 3px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    border: 1px solid rgba(62, 122, 176, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+.about-card::before {
+    content: "✓";
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 2rem;
+    color: #3b7ab0;
+    opacity: 0.2;
+}
+.about-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(30, 58, 95, 0.2), 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.about-card h3 {
+    color: #2e5c8a;
+    margin-bottom: 12px;
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+.about-card p {
+    color: #445;
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+</style>
 </head>
 
 <body>
+<div class="scroll-progress"></div>
 
 <header>
 <h1>SOŠ technická Michalovce</h1>
-<p>Moderné technické vzdelávanie</p>
+<p>Moderné technické vzdelávanie pre budúcnosť</p>
 </header>
+
+<button class="mobile-menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
 
 <nav>
 <a href="index.html">O škole</a>
@@ -22,16 +75,84 @@
 </nav>
 
 <section>
-<h2>O škole</h2>
-<p style="text-align:center;max-width:900px;margin:auto">
-Stredná odborná škola technická v Michalovciach pripravuje študentov
-na prax v oblasti IT, elektrotechniky a priemyslu.
-</p>
+<h2>O našej škole</h2>
+<p style="text-align: center; max-width: 800px; margin: 0 auto 40px; font-size: 1.1rem; color: #556; line-height: 1.8;">Stredná odborná škola technická Michalovce je vedúcou vzdelávacou inštitúciou v regióne, ktorá pripravuje študentov na úspešnú kariéru v oblasti moderných technológií.</p>
+
+<div class="about-grid">
+    <div class="about-card">
+        <h3>Naša misia</h3>
+        <p>Pripravujeme študentov na prax v oblasti IT, elektrotechniky a priemyslu. Kombinujeme kvalitné teoretické vedomosti s praktickými zručnosťami a použitím moderných technológií.</p>
+    </div>
+
+    <div class="about-card">
+        <h3>Moderné vybavenie</h3>
+        <p>Naša škola disponuje špecializovanými laboratóriami, výpočetnými učebňami a profesionálnymi dielňami vybavené najnovšou technikou pre efektívne praktické vzdelávanie.</p>
+    </div>
+
+    <div class="about-card">
+        <h3>Odborná prax</h3>
+        <p>V úzkoj spolupráci s renomovanými firmami v regióne študenti získavajú skúsenosti v rámci duálneho vzdelávania a odborných stáží s reálnym pracovným prostredím.</p>
+    </div>
+</div>
+</section>
+
+<!-- STATISTICS SECTION -->
+<section class="stats-section">
+    <h2 style="color: white; margin-bottom: 40px;">Naše čísla</h2>
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-number">1240+</div>
+            <div class="stat-text">Vzdelaní študenti</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">150+</div>
+            <div class="stat-text">Partnerské firmy</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">95%</div>
+            <div class="stat-text">Úspešnosť zamestnania</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-number">25+</div>
+            <div class="stat-text">Rokov skúseností</div>
+        </div>
+    </div>
 </section>
 
 <footer>
-© 2026 SOŠ technická Michalovce
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>O škole</h3>
+            <p>Poskytujeme moderné technické vzdelávanie s dôrazom na praktické zručnosti a prípravu na pracovný trh.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Rýchle odkazy</h3>
+            <ul>
+                <li><a href="index.html">O škole</a></li>
+                <li><a href="odbory.html">Odbory</a></li>
+                <li><a href="prijimanie.html">Prijímacie konanie</a></li>
+                <li><a href="galeria.html">Galéria</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Kontakt</h3>
+            <p><strong>Adresa:</strong><br>Partizánska 1<br>071 92 Michalovce</p>
+            <p><strong>Telefón:</strong><br><a href="tel:+42156644145">+421 56 644 1459</a></p>
+            <p><strong>Email:</strong><br><a href="mailto:sostmi@sostmi.sk">sostmi@sostmi.sk</a></p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 SOŠ technická Michalovce. Všetky práva vyhradené.</p>
+    </div>
 </footer>
 
+<button class="back-to-top">↑</button>
+
 </body>
+<script src="script.js"></script>
 </html>
+

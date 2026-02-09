@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Add some basic styling for the navbar -->
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #121212;
+            color: #e4e4e7;
+        }
+
+        header {
+            background-color: #1f1f1f;
+            color: #e4e4e7;
+            padding: 1.5em 0;
+            border-bottom: 1px solid #333333;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1em;
+        }
+
+        .site-title {
+            margin: 0;
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5em;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul li a {
+            color: #e4e4e7;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: #0070f3;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 2em auto;
+            padding: 0 1em;
+        }
+
+        section {
+            margin-bottom: 2.5em;
+        }
+
+        h1 {
+            border-bottom: 2px solid #333333;
+            padding-bottom: 0.5em;
+            margin-bottom: 1.5em;
+            font-size: 1.8em;
+        }
+
+        .blog-post {
+            border: 1px solid #333333;
+            padding: 1.5em;
+            margin: 1.5em 0;
+            border-radius: 10px;
+            background-color: #1e1e1e;
+            box-shadow: 0 6px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .blog-post h2 {
+            margin: 0 0 0.8em;
+            color: #ffffff;
+            font-size: 1.5em;
+        }
+
+        .blog-post p {
+            margin: 0.8em 0;
+            color: #cfcfcf;
+        }
+
+        /* Responsive design */
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 1em;
+            }
+
+            .blog-post {
+                padding: 1em;
+                margin: 1em 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            nav {
+                text-align: center;
+            }
+
+            nav ul {
+                padding: 0;
+            }
+
+            .blog-post {
+                padding: 0.8em;
+                margin: 0.8em 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <h1 class="site-title">Moja Stránka</h1>
+            <nav>
+                <ul>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#about">O mne</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Blog content blocks -->
+        <section id="blog">
+            <h1>Blog</h1>
+            <div class="blog-post">
+                <h2>Prvý príspevok</h2>
+                <p>Dátum: 9. február 2026</p>
+                <p>Toto je obsah prvého blogového príspevku. Tu môžete písať o čomkoľvek, čo vás zaujíma.</p>
+            </div>
+            <div class="blog-post">
+                <h2>Druhý príspevok</h2>
+                <p>Dátum: 8. február 2026</p>
+                <p>Toto je obsah druhého blogového príspevku. Podeľte sa o svoje myšlienky a nápady.</p>
+            </div>
+            <div class="blog-post">
+                <h2>Tretí príspevok</h2>
+                <p>Dátum: 7. február 2026</p>
+                <p>Obsah tretieho príspevku. Blogovanie je skvelý spôsob, ako komunikovať so svetom.</p>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section id="about">
+            <h1>O mne</h1>
+            <p>Tu je niečo o mne.</p>
+        </section>
+
+        <!-- Contact section -->
+        <section id="contact">
+            <h1>Kontakt</h1>
+            <p>Kontaktujte ma na email@example.com</p>
+        </section>
+    </main>
+</body>
+</html>

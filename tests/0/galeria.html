@@ -2,15 +2,58 @@
 <html lang="sk">
 <head>
 <meta charset="UTF-8">
-<title>Galéria</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galéria školy – SOŠ technická Michalovce</title>
 <link rel="stylesheet" href="style.css">
+<style>
+.grid.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.grid.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(30, 58, 95, 0.15);
+}
+
+.grid.gallery img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 15px 40px rgba(30, 58, 95, 0.25);
+    filter: brightness(1.05);
+}
+
+.gallery-intro {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    font-size: 1.05rem;
+    color: #556;
+    line-height: 1.8;
+}
+</style>
 </head>
 
 <body>
+<div class="scroll-progress"></div>
 
 <header>
 <h1>Galéria školy</h1>
+<p style="text-align:center;">Pozrite si našu históriu v obrazoch</p>
 </header>
+
+<button class="mobile-menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
 
 <nav>
 <a href="index.html">O škole</a>
@@ -20,12 +63,89 @@
 <a href="kontakt.html">Kontakt</a>
 </nav>
 
-<section class="grid gallery">
-<img src="https://images.unsplash.com/photo-1581092918367-7a7c8c1c4d3c">
-<img src="https://images.unsplash.com/photo-1605745341112-85968b19335b">
+<section>
+<h2>Priestory a vybavenie</h2>
+<p class="gallery-intro">Prehliadnite si naše moderné učebne, laboratóriá, dielne a spoločné priestory. Fotografie dokumentujú kvalitu nášho vybavenia a prostredia, v ktorom sa študenti vzdelávajú.</p>
+
+<div class="grid gallery">
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Študenti pracujúci s počítačmi">
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Moderná počítačová učebňa s technológiou">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="Tímová práca žiakov na projektoch">
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Programovanie a vývoj aplikácií">
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Pracovná dielňa s profesionálnym vybavením">
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Praktické experimenty a cvičenia">
+<img src="https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?auto=format&fit=crop&w=800&q=80" alt="Elektronika a elektrotechnika">
+<img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80" alt="Študijná knižnica a vzdělávací priestor">
+</div>
 </section>
 
-<footer>© 2026 SOŠ technická Michalovce</footer>
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>O škole</h3>
+            <p>Poskytujeme moderné technické vzdelávanie s dôrazom na praktické zručnosti a prípravu na pracovný trh.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Rýchle odkazy</h3>
+            <ul>
+                <li><a href="index.html">O škole</a></li>
+                <li><a href="odbory.html">Odbory</a></li>
+                <li><a href="prijimanie.html">Prijímacie konanie</a></li>
+                <li><a href="galeria.html">Galéria</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Kontakt</h3>
+            <p><strong>Adresa:</strong><br>Partizánska 1<br>071 92 Michalovce</p>
+            <p><strong>Telefón:</strong><br><a href="tel:+42156644145">+421 56 644 1459</a></p>
+            <p><strong>Email:</strong><br><a href="mailto:sostmi@sostmi.sk">sostmi@sostmi.sk</a></p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 SOŠ technická Michalovce. Všetky práva vyhradené.</p>
+    </div>
+</footer>
+
+<button class="back-to-top">↑</button>
+
+</body>
+<script src="script.js"></script>
+</html>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>O škole</h3>
+            <p>Poskytujeme moderné technické vzdelávanie s dôrazom na praktické zručnosti a prípravu na pracovný trh.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Rýchle odkazy</h3>
+            <ul>
+                <li><a href="index.html">O škole</a></li>
+                <li><a href="odbory.html">Odbory</a></li>
+                <li><a href="prijimanie.html">Prijímacie konanie</a></li>
+                <li><a href="galeria.html">Galéria</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Kontakt</h3>
+            <p><strong>Adresa:</strong><br>Technická 15<br>070 01 Michalovce</p>
+            <p><strong>Telefón:</strong><br><a href="tel:+421561234567">+421 56 123 4567</a></p>
+            <p><strong>Email:</strong><br><a href="mailto:info@sositech.sk">info@sositech.sk</a></p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 SOŠ technická Michalovce. Všetky práva vyhradené.</p>
+    </div>
+</footer>
 
 </body>
 </html>

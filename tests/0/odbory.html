@@ -2,15 +2,74 @@
 <html lang="sk">
 <head>
 <meta charset="UTF-8">
-<title>Odbory – SOŠ technická Michalovce</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Študijné odbory – SOŠ technická Michalovce</title>
 <link rel="stylesheet" href="style.css">
+<style>
+.obor-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 40px auto 0 auto;
+}
+.obor-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(30, 58, 95, 0.12);
+    border: 1px solid rgba(62, 122, 176, 0.1);
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+.obor-card:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 20px 40px rgba(30, 58, 95, 0.2);
+}
+.obor-card h3 {
+    color: #2e5c8a;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+.obor-card .obor-subtitle {
+    color: #3b7ab0;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+.obor-card p {
+    color: #556;
+    line-height: 1.8;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+.obor-card ul {
+    margin: 15px 0 0 20px;
+    color: #556;
+}
+.obor-card ul li {
+    margin-bottom: 8px;
+    line-height: 1.6;
+    font-size: 0.9rem;
+}
+</style>
 </head>
 
 <body>
+<div class="scroll-progress"></div>
 
 <header>
 <h1>Študijné odbory</h1>
+<p style="text-align:center;">Svojou ponukou pokrývame oblasti moderného technického vzdelávania</p>
 </header>
+</header>
+
+<button class="mobile-menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
 
 <nav>
 <a href="index.html">O škole</a>
@@ -21,15 +80,81 @@
 </nav>
 
 <section>
-<h2>Naše odbory</h2>
-<div class="grid">
-<div class="card"><h3>Informačné technológie</h3><p>Počítače, siete, softvér</p></div>
-<div class="card"><h3>Elektrotechnika</h3><p>Elektrické zariadenia</p></div>
-<div class="card"><h3>Mechatronika</h3><p>Automatizácia a robotika</p></div>
+<h2>Naše študijné programy</h2>
+
+<div class="obor-grid">
+    <div class="obor-card">
+        <h3>Informačné technológie</h3>
+        <div class="obor-subtitle">IT a programovanie</div>
+        <p>Študijný program zameraný na vývoj, administráciu a bezpečnosť informačných systémov.</p>
+        <ul>
+            <li>Webové aplikácie a programovanie</li>
+            <li>Databázy a dátové štruktúry</li>
+            <li>Bezpečnosť informácií</li>
+            <li>Sieťové technológie</li>
+        </ul>
+    </div>
+
+    <div class="obor-card">
+        <h3>Elektrotechnika</h3>
+        <div class="obor-subtitle">Elektrické zariadenia</div>
+        <p>Komplexný program pre prácu s elektrickými systémami a zariadeniami v priemysle.</p>
+        <ul>
+            <li>Elektrické stroje a transformátory</li>
+            <li>Energetika a rozvodne</li>
+            <li>Automatizácia procesov</li>
+            <li>Kontrola a testovanie zariadení</li>
+        </ul>
+    </div>
+
+    <div class="obor-card">
+        <h3>Mechatronika</h3>
+        <div class="obor-subtitle">Robotika a automatizácia</div>
+        <p>Pokročilý program kombinujúci mechaniku, elektroniku a informatiku pre moderný priemysel.</p>
+        <ul>
+            <li>Priemyselné roboty a manipulátory</li>
+            <li>Pneumatické a hydraulické systémy</li>
+            <li>PLC a riadiace systémy</li>
+            <li>Údržba a diagnostika</li>
+        </ul>
+    </div>
 </div>
 </section>
 
-<footer>© 2026 SOŠ technická Michalovce</footer>
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>O škole</h3>
+            <p>Poskytujeme moderné technické vzdelávanie s dôrazom na praktické zručnosti a prípravu na pracovný trh.</p>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Rýchle odkazy</h3>
+            <ul>
+                <li><a href="index.html">O škole</a></li>
+                <li><a href="odbory.html">Odbory</a></li>
+                <li><a href="prijimanie.html">Prijímacie konanie</a></li>
+                <li><a href="galeria.html">Galéria</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Kontakt</h3>
+            <p><strong>Adresa:</strong><br>Partizánska 1<br>071 92 Michalovce</p>
+            <p><strong>Telefón:</strong><br><a href="tel:+42156644145">+421 56 644 1459</a></p>
+            <p><strong>Email:</strong><br><a href="mailto:sostmi@sostmi.sk">sostmi@sostmi.sk</a></p>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 SOŠ technická Michalovce. Všetky práva vyhradené.</p>
+    </div>
+</footer>
+</footer>
+
+<button class="back-to-top">↑</button>
 
 </body>
+<script src="script.js"></script>
 </html>
